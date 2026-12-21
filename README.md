@@ -110,7 +110,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Questions and ideas are welcome in
 
 ## License
 
-[MIT](LICENSE) © 2026 Claudio Seca
+[MIT](LICENSE) © 2026 Claudio Secai
 
 ## Note
 
