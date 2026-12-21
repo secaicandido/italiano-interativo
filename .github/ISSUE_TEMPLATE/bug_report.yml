@@ -1,0 +1,31 @@
+name: Bug report
+description: Something is broken or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, expected vs actual behavior.
+    validations:
+      required: true
+  - type: input
+    id: route
+    attributes:
+      label: Where (route / screen)
+      placeholder: "#/lesson/italian-part-1-.../..."
+  - type: dropdown
+    id: env
+    attributes:
+      label: Environment
+      options:
+        - Local dev (npm run dev)
+        - Static build (npm run serve)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors / screenshots
+      render: shell

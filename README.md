@@ -3,6 +3,11 @@
 A learning UI built on top of five downloaded Italian courses from LinkedIn
 Learning (52 lessons with real videos and synchronized `.srt` transcripts).
 
+![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?logo=tailwindcss&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-1e7355)
+
 ![Library](docs/screenshots/library.png)
 
 ## Features
@@ -49,6 +54,21 @@ npm run build
 npm run serve      # http://localhost:4173
 ```
 
+## Deploy
+
+A GitHub Pages workflow ships in `.github/workflows/deploy.yml`. It builds the
+app with the `/italiano-interativo/` base path and deploys the `dist` artifact.
+
+GitHub Pages is **not available for this repository as configured**: Pages on a
+private repository requires a paid plan, and publishing the site publicly would
+expose the course transcripts. To enable it later:
+
+1. Settings → Pages → Source: **GitHub Actions**
+2. Push to `main` (or run the workflow manually)
+
+Any static host (Netlify, Vercel, Cloudflare Pages, an S3 bucket) works too:
+build with `BASE_PATH=<your path> npm run build` and serve `dist/`.
+
 ## Project structure
 
 ```
@@ -64,6 +84,8 @@ src/
     Practice.jsx Progress.jsx    Ring.jsx
 scripts/
   generate-data.py       # rebuilds courses.json from the course folders
+docs/
+  ARCHITECTURE.md        # structure, decisions, data flow
 ```
 
 ## Regenerating the data
@@ -80,6 +102,15 @@ python3 scripts/generate-data.py
 | Lesson player | Practice |
 | --- | --- |
 | ![Lesson](docs/screenshots/lesson.png) | ![Practice](docs/screenshots/practice.png) |
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Questions and ideas are welcome in
+[Discussions](https://github.com/secaicandido/italiano-interativo/discussions).
+
+## License
+
+[MIT](LICENSE) © 2026 Claudio Seca
 
 ## Note
 
