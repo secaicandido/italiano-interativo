@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #faf6ee;
+  --color-card: #fffdf7;
+  --color-ink: #211a15;
+  --color-soft: #6e6157;
+  --color-verde: #1e7355;
+  --color-terra: #be4b1f;
+  --color-olive: #8c8455;
+  --color-line: #e5dccb;
+  --color-wash: #f2ecdf;
+
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+}
+
+::selection {
+  background: #1e7355;
+  color: #fffdf7;
+}
+
+/* thin Italian tricolour hairline */
+.tricolore {
+  background: linear-gradient(
+    to right,
+    #1e7355 0 33.33%,
+    #faf6ee 33.33% 66.66%,
+    #be4b1f 66.66% 100%
+  );
+}
+
+/* transcript scroll area */
+.transcript-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #d8cdb8 transparent;
+}
+.transcript-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.transcript-scroll::-webkit-scrollbar-thumb {
+  background: #d8cdb8;
+  border-radius: 999px;
+}
+
+mark {
+  background: #f3e2b8;
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
