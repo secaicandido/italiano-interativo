@@ -207,7 +207,7 @@ export default function Lesson({ course, lesson, go }) {
             ) : (
               <video
                 ref={videoRef}
-                src={lesson.video}
+                src={import.meta.env.BASE_URL + lesson.video.replace(/^\//, "")}
                 controls
                 playsInline
                 preload="metadata"
